@@ -39,6 +39,7 @@ const MENU = [
     ],
   },
   { label: "drawings", href: "pages/drawings/" },
+  { label: "exhibitions", href: "pages/exhibitions/" },
   { label: "cv", href: "pages/cv/", className: "cv-item" },
   { label: "contact", href: "pages/contact/", className: "contact-item" },
 ];
